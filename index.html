@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POWERHIVE PREPARE Candidate Microsite</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Outfit:wght@300;400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Inter',Arial,sans-serif;background:#FAF5E9}
+h1,h2,h3,p{margin:0}
+a{text-decoration:none}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes ring{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.7);opacity:0}}
+@keyframes charge{0%,8%{opacity:.15}28%,82%{opacity:1}100%{opacity:.15}}
+@keyframes travel{0%{left:0}100%{left:calc(100% - 12px)}}
+.fu{animation:fadeUp .8s ease both}.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}.d5{animation-delay:.7s}
+.ringc{transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+.bar{animation:charge 3.6s ease-in-out infinite}.b1{animation-delay:.4s}.b2{animation-delay:.8s}.b3{animation-delay:1.2s}
+.dot{animation:travel 6s ease-in-out infinite alternate}
+.card{transition:transform .25s ease,border-color .25s ease}.card:hover{transform:translateY(-6px);border-color:#0052CC}
+.btn{display:inline-block;transition:transform .2s ease}.btn:hover{transform:scale(1.05)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+details.pc{background:#FFFBF2;border:1px solid #E3D9C0;border-radius:20px}
+details.pc summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 28px;cursor:pointer;list-style:none;font-family:'Outfit',Arial,sans-serif;font-size:22px;font-weight:400;color:#152D47}
+details.pc summary::-webkit-details-marker{display:none}
+details.pc summary::after{content:"+";flex:none;font-size:28px;font-weight:300;line-height:1;color:#0066FF}
+details.pc[open] summary::after{content:"\2013"}
+details.pc summary:hover{color:#0052CC}
+#policies details.pc summary{padding:20px;font-size:18px}
+#policies details.pc summary>span{gap:12px!important}
+#policies details.pc summary>span>span:first-child{width:40px!important;height:40px!important}
+#policies .rows{padding:0 20px 14px}
+.rows{padding:0 28px 14px}
+summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;cursor:pointer;list-style:none;font-size:18px;font-weight:500;color:#152D47}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;font-size:26px;font-weight:300;line-height:1;color:#0066FF;transition:transform .2s ease}
+details[open] summary::after{content:"\2013"}
+summary:hover{color:#0052CC}
+summary:focus-visible{outline:2px solid #0066FF;outline-offset:4px}
+details[open] .ans{animation:fadeUp .35s ease both}
+@keyframes drawLine{0%{transform:scaleX(0)}55%,100%{transform:scaleX(1)}}
+.uline{transform-origin:center;animation:drawLine 3.2s ease-in-out infinite}
+#videos{position:relative}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.modal{display:none;position:fixed;left:0;right:0;top:0;bottom:0;z-index:50;align-items:center;justify-content:center;padding:24px;background:rgba(21,45,71,0.55);overflow:auto}
+.modal:target{display:flex;animation:fadeIn .25s ease both}
+.modal:target .mbox{animation:pop .3s ease both}
+.modal.is-open{display:flex;animation:fadeIn .25s ease both}
+.modal.is-open .mbox{animation:pop .3s ease both}
+.mback{position:absolute;top:0;left:0;width:100%;height:100%;cursor:default}
+.mbox{position:relative;margin:auto;width:100%;max-width:640px;box-sizing:border-box;background:#FFFBF2;border:1px solid #E3D9C0;border-radius:24px;padding:20px;box-shadow:0 24px 60px rgba(21,45,71,0.35)}
+.mclose{position:absolute;top:-14px;right:-14px;width:44px;height:44px;border-radius:50%;background:#D92D20;display:flex;align-items:center;justify-content:center;transition:transform .2s ease}
+.mclose:hover{transform:scale(1.08)}
+.mclose:focus-visible{outline:2px solid #152D47;outline-offset:3px}
+.mmedia img{display:block;width:100%;height:auto;border-radius:14px}
+.mvideo{position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000}
+.mvideo iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+html{-webkit-text-size-adjust:100%;overflow-x:hidden}
+p{line-height:1.6}
+div[style*="minmax(340px"]{grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr))!important}
+div[style*="minmax(300px"]{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))!important}
+div[style*="minmax(280px"]{grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))!important}
+h1{font-size:clamp(34px,9.5vw,68px)!important}
+@media (hover:none){.card:hover{transform:none;border-color:#E3D9C0}}
+@media (max-width:640px){
+header{padding:12px 12px 4px!important}
+header>div{border-radius:22px!important;padding:12px 16px!important;gap:6px!important;justify-content:flex-start!important}
+header nav{gap:2px 16px!important;font-size:14px!important}
+header nav a{padding:6px 0!important}
+section{padding-left:16px!important;padding-right:16px!important}
+section[style*="padding:64px 24px 56px"]{padding-top:40px!important;padding-bottom:40px!important}
+section h2{font-size:clamp(28px,8.2vw,34px)!important;line-height:1.2!important}
+div[style*="font-size:76px"]{font-size:54px!important}
+.card.fu{padding:18px 16px!important}
+div[style*="padding:32px"]{padding:22px!important}
+div[style*="padding:12px 32px"]{padding:8px 18px!important}
+div[style*="padding:64px 32px"]{padding:40px 20px!important}
+section[style*="background:#152D47"]{padding:48px 20px!important}
+.mbox{padding:14px!important}
+details.pc summary{padding:18px!important}
+.ans[style*="padding:0 28px"]{padding-left:18px!important;padding-right:18px!important}
+p.ans[style*="padding:0 40px 22px 0"]{padding-right:8px!important}
+}
+html.gate-skip #gate{display:none!important}
+html.gate-open{overflow:hidden}
+#gate{position:fixed;top:0;right:0;bottom:0;left:0;z-index:200;display:flex;flex-direction:column;background:radial-gradient(ellipse at 50% 0%,#DCE8FF 0%,#FAF5E9 62%);overflow:auto;transition:opacity .6s ease}
+#gate.out{opacity:0;pointer-events:none}
+#gate .gbody{position:relative;flex:1;display:flex;align-items:center;justify-content:center;text-align:center;padding:32px 22px}
+#gate .gdots{position:absolute;top:0;right:0;bottom:0;left:0;background-image:radial-gradient(rgba(0,102,255,.26) 1.6px,transparent 1.7px);background-size:26px 26px;-webkit-mask-image:radial-gradient(ellipse at 50% 46%,transparent 0,transparent 40%,#000 100%);mask-image:radial-gradient(ellipse at 50% 46%,transparent 0,transparent 40%,#000 100%)}
+#gate .gcol{position:relative;display:flex;flex-direction:column;align-items:center}
+#gate .gpill{margin-top:24px;border:1px solid #BFD4FF;color:#0052CC;font-size:13px;letter-spacing:.16em;padding:7px 18px;border-radius:999px}
+#gate h1{margin-top:20px;font-family:'Outfit',Arial,sans-serif;font-weight:300;line-height:1.1;color:#152D47;font-size:clamp(32px,7vw,56px)!important}
+#gate .gsub{margin-top:14px;font-size:clamp(17px,2.4vw,20px);color:#4C4C4C}
+#gate .grow{margin-top:26px;display:flex;gap:12px;align-items:stretch}
+#gname{width:300px;max-width:100%;height:54px;box-sizing:border-box;border:1.5px solid #BFD4FF;border-radius:16px;background:#fff;padding:0 18px;font-family:inherit;font-size:17px;color:#152D47;outline:none}
+#gname:focus{border-color:#0066FF;box-shadow:0 0 0 4px rgba(0,102,255,.15)}
+#gbtn{height:54px;padding:0 26px;border:0;border-radius:16px;background:#0066FF;color:#fff;font-family:inherit;font-size:17px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;box-shadow:0 10px 24px rgba(0,82,204,.28)}
+#gbtn:hover{background:#0052CC}
+#gmsg{min-height:20px;margin-top:10px;font-size:14px;color:#0052CC}
+#gate .gstrip{background:#152D47;padding:20px;display:flex;justify-content:center}
+#gs2{display:none}
+#gate.go #gs1{display:none}
+#gate.go #gs2{display:block}
+@media (max-width:560px){#gate .grow{flex-direction:column;width:100%;max-width:300px}#gname{width:100%}}
+</style>
+<script>
+(function(){
+function closeOthers(keep){document.querySelectorAll('details[open]').forEach(function(d){if(d!==keep){d.open=false;}});}
+document.addEventListener('click',function(e){var keep=e.target.closest?e.target.closest('details'):null;closeOthers(keep);});
+document.addEventListener('toggle',function(e){if(e.target.tagName==='DETAILS'&&e.target.open){closeOthers(e.target);}},true);
+})();
+</script>
+<script>
+(function(){
+if('scrollRestoration' in history){history.scrollRestoration='manual';}
+if(location.hash){history.replaceState(null,'',location.pathname+location.search);}
+window.addEventListener('load',function(){window.scrollTo(0,0);});
+var openId=null;
+function setOpen(m,on){var f=m.querySelector('iframe[data-src]');if(f){var cur=f.getAttribute('src');if(on){f.setAttribute('src',f.getAttribute('data-src'));}else if(cur&&cur!=='about:blank'){f.setAttribute('src','about:blank');}}m.classList.toggle('is-open',on);}
+function closeModal(){if(openId){var m=document.getElementById(openId);if(m){setOpen(m,false);}openId=null;document.documentElement.style.overflow='';}}
+function openModal(id){var m=document.getElementById(id);if(!m){return;}closeModal();setOpen(m,true);openId=id;document.documentElement.style.overflow='hidden';}
+document.addEventListener('click',function(e){var t=e.target;if(!t.closest){return;}var a=t.closest('a[href^="#video-"]');if(a){e.preventDefault();openModal(a.getAttribute('href').slice(1));return;}if(t.closest('.mclose, .mback')){e.preventDefault();closeModal();}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeModal();}});
+})();
+</script>
+<script>
+(function(){try{if(sessionStorage.getItem('pp_name')){document.documentElement.classList.add('gate-skip');}else{document.documentElement.classList.add('gate-open');}}catch(e){document.documentElement.classList.add('gate-open');}})();
+document.addEventListener('DOMContentLoaded',function(){
+var gate=document.getElementById('gate');if(!gate){return;}
+var inp=document.getElementById('gname'),btn=document.getElementById('gbtn'),msg=document.getElementById('gmsg'),wel=document.getElementById('gwel');
+function stored(){try{return sessionStorage.getItem('pp_name')||'';}catch(e){return '';}}
+function hello(n){var h=document.getElementById('hello');if(h&&n){h.textContent='Welcome, '+n+'.';h.style.display='block';}}
+var s=stored();
+if(s){hello(s);}else if(window.matchMedia&&window.matchMedia('(hover:hover)').matches){inp.focus();}
+function enter(){var v=inp.value.replace(/\s+/g,' ').trim().slice(0,40);if(!v){msg.textContent='Please enter your name to continue.';inp.focus();return;}v=v.replace(/\S+/g,function(w){return w.charAt(0).toUpperCase()+w.slice(1);});try{sessionStorage.setItem('pp_name',v);}catch(e){}hello(v);wel.textContent='Welcome, '+v+'.';gate.classList.add('go');setTimeout(function(){document.documentElement.classList.remove('gate-open');gate.classList.add('out');window.scrollTo(0,0);setTimeout(function(){gate.style.display='none';},650);},2000);}
+btn.addEventListener('click',enter);
+inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();enter();}});
+inp.addEventListener('input',function(){msg.textContent='';});
+});
+</script>
+
+</head>
+<body>
+
+
+<div id="gate" role="dialog" aria-modal="true" aria-label="Welcome to PowerHive">
+<div class="gbody"><div class="gdots"></div>
+<div class="gcol">
+<img src="assets/powerhive-logo.png" alt="PowerHive" width="1245" height="300" style="display:block;width:280px;max-width:74%;max-height:76px;height:auto;object-fit:contain;margin:0 auto 4px">
+<div class="gpill">PREPARE</div>
+<div id="gs1"><h1>Welcome to PowerHive</h1><p class="gsub">Please enter your name to continue.</p><div class="grow"><input id="gname" type="text" placeholder="Your name" aria-label="Your name" autocomplete="given-name" maxlength="40"><button id="gbtn" type="button">Continue <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12 H19 M13 6 L19 12 L13 18"></path></svg></button></div><p id="gmsg" role="status"></p></div>
+<div id="gs2"><h1 id="gwel">Welcome.</h1><p class="gsub">Taking you in…</p><svg width="220" height="90" viewBox="0 0 220 90" aria-hidden="true" style="margin-top:20px"><rect x="2" y="4" width="204" height="62" rx="14" fill="none" stroke="#0066FF" stroke-width="2"></rect><rect x="209" y="22" width="8" height="26" rx="3" fill="#0066FF"></rect><rect class="bar" x="12" y="14" width="38" height="42" rx="6" fill="#0066FF"></rect><rect class="bar b1" x="58" y="14" width="38" height="42" rx="6" fill="#0066FF"></rect><rect class="bar b2" x="104" y="14" width="38" height="42" rx="6" fill="#0066FF"></rect><rect class="bar b3" x="150" y="14" width="38" height="42" rx="6" fill="#0066FF"></rect></svg></div>
+</div></div>
+<div class="gstrip"><img src="assets/vikramsolar-logo.png" alt="A Vikram Solar Enterprise" width="720" height="89" style="display:block;width:190px;max-width:70%;height:auto"></div>
+</div>
+<noscript><style>#gate{display:none!important}</style></noscript>
+
+<div style="font-family:'Inter',Arial,sans-serif;color:#152D47;background:#FAF5E9">
+
+<header style="padding:20px 24px">
+<div style="max-width:1120px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;background:#FFFBF2;border:1px solid #E3D9C0;border-radius:999px;padding:12px 14px 12px 28px">
+<div style="font-weight:600;font-size:16px;letter-spacing:0.06em">POWERHIVE <span style="color:#0052CC">PREPARE</span></div>
+<nav style="display:flex;gap:28px;flex-wrap:wrap;font-size:15px">
+<a href="#prepare" style="color:#152D47">PREPARE</a><a href="#videos" style="color:#152D47">Videos</a><a href="#policies" style="color:#152D47">Policies</a><a href="#documents" style="color:#152D47">Documents</a><a href="#contact" style="color:#152D47">Contact</a><a href="#settling-in" style="color:#152D47">Settling In</a><a href="#help" style="color:#152D47">Help</a>
+</nav>
+</div>
+</header>
+
+<section style="padding:64px 24px 56px;background:radial-gradient(ellipse at 50% 0%,#DCE8FF 0%,#FAF5E9 62%)">
+<div style="max-width:880px;margin:0 auto;text-align:center">
+<img src="assets/powerhive-logo.png" alt="PowerHive" width="1245" height="300" style="display:block;width:270px;max-width:72%;max-height:76px;height:auto;object-fit:contain;margin:0 auto 4px">
+<p id="hello" style="display:none;margin:0 0 18px;font-family:'Outfit',Arial,sans-serif;font-weight:300;font-size:26px;color:#0052CC"></p>
+<div class="fu d1" style="display:inline-block;border:1px solid #BFD4FF;color:#0052CC;font-size:14px;padding:8px 18px;border-radius:999px">PREPARE: a gentle guide to help you settle in before Day 1</div>
+<h1 class="fu d2" style="margin-top:28px;font-family:'Outfit',Arial,sans-serif;font-weight:300;font-size:68px;line-height:1.1;color:#152D47">Ready, set, PowerHive!<br>Your journey to Day 1 starts here.</h1>
+<p class="fu d3" style="margin:24px auto 0;max-width:620px;font-size:19px;line-height:1.6;color:#4C4C4C">Everything that's good to know before you join, all in one place.</p>
+<div class="fu d5" style="margin-top:32px"><svg width="220" height="90" viewBox="0 0 220 90" aria-hidden="true"><rect x="2" y="4" width="204" height="62" rx="14" fill="none" stroke="#0066FF" stroke-width="2"></rect><rect x="209" y="22" width="8" height="26" rx="3" fill="#0066FF"></rect><rect class="bar" x="12" y="14" width="38" height="42" rx="6" fill="#0066FF"></rect><rect class="bar b1" x="58" y="14" width="38" height="42" rx="6" fill="#0066FF"></rect><rect class="bar b2" x="104" y="14" width="38" height="42" rx="6" fill="#0066FF"></rect><rect class="bar b3" x="150" y="14" width="38" height="42" rx="6" fill="#0066FF"></rect></svg><p style="margin-top:8px;font-size:14px;color:#4C4C4C">Charging up for Day 1</p></div>
+</div>
+</section>
+
+<section id="prepare" style="padding:40px 24px">
+<div style="max-width:1120px;margin:0 auto">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px">
+<div class="card fu" style="animation-delay:0.10s;background:#FFFBF2;border:1px solid #E3D9C0;border-radius:20px;padding:22px 20px"><div style="font-family:'Outfit',Arial,sans-serif;font-size:76px;font-weight:300;line-height:1;color:#0052CC">P</div><h3 style="margin-top:18px;font-family:'Outfit',Arial,sans-serif;font-size:22px;font-weight:400;color:#152D47">Pivot</h3><p style="margin-top:8px;font-size:15px;line-height:1.5;color:#4C4C4C">The moment you say yes, we're already in motion.</p></div>
+<div class="card fu" style="animation-delay:0.22s;background:#FFFBF2;border:1px solid #E3D9C0;border-radius:20px;padding:22px 20px"><div style="font-family:'Outfit',Arial,sans-serif;font-size:76px;font-weight:300;line-height:1;color:#0052CC">R</div><h3 style="margin-top:18px;font-family:'Outfit',Arial,sans-serif;font-size:22px;font-weight:400;color:#152D47">Rise</h3><p style="margin-top:8px;font-size:15px;line-height:1.5;color:#4C4C4C">We handle the background, you handle the excitement.</p></div>
+<div class="card fu" style="animation-delay:0.34s;background:#FFFBF2;border:1px solid #E3D9C0;border-radius:20px;padding:22px 20px"><div style="font-family:'Outfit',Arial,sans-serif;font-size:76px;font-weight:300;line-height:1;color:#0052CC">E</div><h3 style="margin-top:18px;font-family:'Outfit',Arial,sans-serif;font-size:22px;font-weight:400;color:#152D47">Embrace</h3><p style="margin-top:8px;font-size:15px;line-height:1.5;color:#4C4C4C">Meet the people and the story you're about to join.</p></div>
+<div class="card fu" style="animation-delay:0.46s;background:#FFFBF2;border:1px solid #E3D9C0;border-radius:20px;padding:22px 20px"><div style="font-family:'Outfit',Arial,sans-serif;font-size:76px;font-weight:300;line-height:1;color:#0052CC">P</div><h3 style="margin-top:18px;font-family:'Outfit',Arial,sans-serif;font-size:22px;font-weight:400;color:#152D47">Partner</h3><p style="margin-top:8px;font-size:15px;line-height:1.5;color:#4C4C4C">A head start with the team.</p></div>
+<div class="card fu" style="animation-delay:0.58s;background:#FFFBF2;border:1px solid #E3D9C0;border-radius:20px;padding:22px 20px"><div style="font-family:'Outfit',Arial,sans-serif;font-size:76px;font-weight:300;line-height:1;color:#0052CC">A</div><h3 style="margin-top:18px;font-family:'Outfit',Arial,sans-serif;font-size:22px;font-weight:400;color:#152D47">Anchor</h3><p style="margin-top:8px;font-size:15px;line-height:1.5;color:#4C4C4C">Support that travels with you, wherever you're coming from.</p></div>
+<div class="card fu" style="animation-delay:0.70s;background:#FFFBF2;border:1px solid #E3D9C0;border-radius:20px;padding:22px 20px"><div style="font-family:'Outfit',Arial,sans-serif;font-size:76px;font-weight:300;line-height:1;color:#0052CC">R</div><h3 style="margin-top:18px;font-family:'Outfit',Arial,sans-serif;font-size:22px;font-weight:400;color:#152D47">Reassure</h3><p style="margin-top:8px;font-size:15px;line-height:1.5;color:#4C4C4C">Questions don't wait for Day 1 — neither do we.</p></div>
+<div class="card fu" style="animation-delay:0.82s;background:#FFFBF2;border:1px solid #E3D9C0;border-radius:20px;padding:22px 20px"><div style="font-family:'Outfit',Arial,sans-serif;font-size:76px;font-weight:300;line-height:1;color:#0052CC">E</div><h3 style="margin-top:18px;font-family:'Outfit',Arial,sans-serif;font-size:22px;font-weight:400;color:#152D47">Elevate</h3><p style="margin-top:8px;font-size:15px;line-height:1.5;color:#4C4C4C">A sneak peek at what Day 1 really feels like.</p></div>
+</div>
+</div>
+</section>
+
+<section id="videos" style="padding:40px 24px">
+<div style="max-width:1120px;margin:0 auto">
+<h2 style="font-family:'Outfit',Arial,sans-serif;font-weight:300;font-size:44px;color:#152D47">Who we are</h2>
+<p style="margin-top:10px;font-size:17px;color:#4C4C4C"><br></p>
+<div style="margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
+<div style="display:flex;flex-direction:column"><a href="#video-hr" aria-label="Play HR welcome video" style="display:flex;flex:1;color:inherit"><div class="card" style="flex:1;min-width:0;background:#FFFBF2;border:1px solid #E3D9C0;border-radius:20px;overflow:hidden"><img src="assets/hr-welcome.webp" alt="Welcome to PowerHive! We’re excited to have you onboard!" style="display:block;width:100%;height:auto"><div style="padding:24px"><div style="font-size:14px;color:#0052CC;font-weight:600">01</div><h3 style="margin-top:8px;font-family:'Outfit',Arial,sans-serif;font-size:24px;font-weight:400;color:#152D47">A warm hello from HR</h3><p style="margin-top:8px;font-size:15px;line-height:1.5;color:#4C4C4C">What to expect next, and who is here for you.</p></div></div></a></div>
+<div style="display:flex;flex-direction:column"><a href="#video-ceo" aria-label="Play CEO welcome video" style="display:flex;flex:1;color:inherit"><div class="card" style="flex:1;min-width:0;background:#FFFBF2;border:1px solid #E3D9C0;border-radius:20px;overflow:hidden"><img src="assets/ceo-welcome.webp" alt="A warm welcome from our CEO" style="display:block;width:100%;height:auto"><div style="padding:24px"><div style="font-size:14px;color:#0052CC;font-weight:600">02</div><h3 style="margin-top:8px;font-family:'Outfit',Arial,sans-serif;font-size:24px;font-weight:400;color:#152D47">CEO welcome</h3><p style="margin-top:8px;font-size:15px;line-height:1.5;color:#4C4C4C">A welcome from our CEO.</p></div></div></a></div>
+<div style="display:flex;flex-direction:column"><a href="#video-story" aria-label="Play: Our company story" style="display:flex;flex:1;color:inherit"><div class="card" style="flex:1;min-width:0;background:#FFFBF2;border:1px solid #E3D9C0;border-radius:20px;overflow:hidden"><img src="assets/company-story.webp" alt="Our company story: our journey, our purpose, a brighter tomorrow together" style="display:block;width:100%;height:auto"><div style="padding:24px"><div style="font-size:14px;color:#0052CC;font-weight:600">03</div><h3 style="margin-top:8px;font-family:'Outfit',Arial,sans-serif;font-size:24px;font-weight:400;color:#152D47">Our company story</h3><p style="margin-top:8px;font-size:15px;line-height:1.5;color:#4C4C4C">Get to know PowerHive and what we're building together.</p></div></div></a></div>
+</div>
+</div>
+<div id="video-hr" class="modal"><a class="mback" href="#videos" aria-label="Close video"></a><div class="mbox"><h3 style="margin:0 40px 14px 0;font-family:'Outfit',Arial,sans-serif;font-size:22px;font-weight:400;color:#152D47">A warm hello from HR</h3><a class="mclose" href="#videos" aria-label="Close video"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4 L16 16 M16 4 L4 16" stroke="#FFFBF2" stroke-width="2.5" stroke-linecap="round" fill="none"></path></svg></a><div class="mmedia"><img src="assets/hr-welcome.webp" alt="Welcome to PowerHive! We’re excited to have you onboard!"></div></div></div>
+<div id="video-ceo" class="modal"><a class="mback" href="#videos" aria-label="Close video"></a><div class="mbox"><h3 style="margin:0 40px 14px 0;font-family:'Outfit',Arial,sans-serif;font-size:22px;font-weight:400;color:#152D47">CEO welcome</h3><a class="mclose" href="#videos" aria-label="Close video"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4 L16 16 M16 4 L4 16" stroke="#FFFBF2" stroke-width="2.5" stroke-linecap="round" fill="none"></path></svg></a><div class="mmedia"><img src="assets/ceo-welcome.webp" alt="A warm welcome from our CEO"></div></div></div>
+<div id="video-story" class="modal"><a class="mback" href="#videos" aria-label="Close video"></a><div class="mbox" style="max-width:760px"><h3 style="margin:0 40px 14px 0;font-family:'Outfit',Arial,sans-serif;font-size:22px;font-weight:400;color:#152D47">Our company story</h3><a class="mclose" href="#videos" aria-label="Close video"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4 L16 16 M16 4 L4 16" stroke="#FFFBF2" stroke-width="2.5" stroke-linecap="round" fill="none"></path></svg></a><div class="mvideo"><iframe data-src="https://www.youtube-nocookie.com/embed/WglzgScVP1g?autoplay=1&rel=0&playsinline=1" title="Our company story" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div></div>
+</section>
+
+<section id="policies" style="padding:40px 24px">
+<div style="max-width:1120px;margin:0 auto">
+<h2 style="font-family:'Outfit',Arial,sans-serif;font-weight:300;font-size:44px;color:#152D47">Life at PowerHive</h2>
+<p style="margin-top:10px;font-size:17px;color:#4C4C4C">A few things that are good to know before you join. We'll go through everything together once you're with us.</p>
+<div style="margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;align-items:start">
+<details class="pc"><summary><span style="display:flex;align-items:center;gap:16px"><span style="flex:none;width:48px;height:48px;border-radius:50%;background:#0066FF;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FFFBF2" stroke-width="1.8" stroke-linecap="round" linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7 V12 L15.5 14"></path></svg></span><span>Working hours</span></span></summary><div class="ans rows"><div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #E3D9C0"><span style="font-size:15px;color:#4C4C4C">Shift timings</span><span style="font-size:15px;font-weight:600;color:#152D47;text-align:right">9:30 AM – 6:30 PM</span></div><div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #E3D9C0"><span style="font-size:15px;color:#4C4C4C">Work hours per day</span><span style="font-size:15px;font-weight:600;color:#152D47;text-align:right">9 hours</span></div><div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0"><span style="font-size:15px;color:#4C4C4C">Weekly off</span><span style="font-size:15px;font-weight:600;color:#152D47;text-align:right">Sundays and 2nd &amp; 4th Saturdays</span></div></div></details>
+<details class="pc"><summary><span style="display:flex;align-items:center;gap:16px"><span style="flex:none;width:48px;height:48px;border-radius:50%;background:#0066FF;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FFFBF2" stroke-width="1.8" stroke-linecap="round" linejoin="round"><path d="M12 3 L20 6 V12 C20 17 16 20 12 21 C8 20 4 17 4 12 V6 Z"></path><path d="M12 8 V15 M8.5 11.5 H15.5"></path></svg></span><span>Health cover (Mediclaim)</span></span></summary><div class="ans rows"><div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #E3D9C0"><span style="font-size:15px;color:#4C4C4C">Cover amount</span><span style="font-size:15px;font-weight:600;color:#152D47;text-align:right">₹3,00,000 – ₹4,50,000 (depends on your role)</span></div><div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #E3D9C0"><span style="font-size:15px;color:#4C4C4C">Covers</span><span style="font-size:15px;font-weight:600;color:#152D47;text-align:right">You + spouse + up to 2 children (till 25 years)</span></div><div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0"><span style="font-size:15px;color:#4C4C4C">Also covers</span><span style="font-size:15px;font-weight:600;color:#152D47;text-align:right">Parents or in-laws (anyone)</span></div></div></details>
+<details class="pc"><summary><span style="display:flex;align-items:center;gap:16px"><span style="flex:none;width:48px;height:48px;border-radius:50%;background:#0066FF;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FFFBF2" stroke-width="1.8" stroke-linecap="round" linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10 H21 M8 3 V7 M16 3 V7"></path></svg></span><span>Leave</span></span></summary><div class="ans rows"><div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #E3D9C0"><span style="font-size:15px;color:#4C4C4C">Annual Leave</span><span style="font-size:15px;font-weight:600;color:#152D47;text-align:right">24 days a year, carry up to 10 forward</span></div><div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #E3D9C0"><span style="font-size:15px;color:#4C4C4C">Sick Leave</span><span style="font-size:15px;font-weight:600;color:#152D47;text-align:right">7 days a year</span></div><div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #E3D9C0"><span style="font-size:15px;color:#4C4C4C">Public holidays</span><span style="font-size:15px;font-weight:600;color:#152D47;text-align:right">12 a year, 2 of your choosing</span></div><div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #E3D9C0"><span style="font-size:15px;color:#4C4C4C">Bereavement</span><span style="font-size:15px;font-weight:600;color:#152D47;text-align:right">3 days</span></div><div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid #E3D9C0"><span style="font-size:15px;color:#4C4C4C">Maternity</span><span style="font-size:15px;font-weight:600;color:#152D47;text-align:right">26 weeks (up to 2 children)</span></div><div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0"><span style="font-size:15px;color:#4C4C4C">Paternity</span><span style="font-size:15px;font-weight:600;color:#152D47;text-align:right">7 days (first 12 weeks, up to 2 children)</span></div></div></details>
+<details class="pc"><summary><span style="display:flex;align-items:center;gap:16px"><span style="flex:none;width:48px;height:48px;border-radius:50%;background:#0066FF;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FFFBF2" stroke-width="1.8" stroke-linecap="round" linejoin="round"><path d="M21 3 L10 14 M21 3 L14 21 L10 14 L3 10 Z"></path></svg></span><span>Travel &amp; mobility</span></span></summary><p class="ans" style="margin:0;padding:0 20px 20px;font-size:15px;line-height:1.6;color:#4C4C4C">If your role involves travel, PowerHive supports your trips with booking assistance, accommodation and a per-trip allowance — all scaled to your role, so you’re looked after wherever work takes you. Your HR contact will be happy to walk you through the details once you join.</p></details>
+</div>
+</div>
+</section>
+
+<section id="documents" style="padding:40px 24px">
+<div style="max-width:1120px;margin:0 auto">
+<h2 style="font-family:'Outfit',Arial,sans-serif;font-weight:300;font-size:44px;color:#152D47">Your documents</h2>
+<div style="margin-top:28px;background:#FFFBF2;border:1px solid #E3D9C0;border-radius:20px;padding:12px 32px">
+<details style="border-bottom:1px solid #E3D9C0"><summary>Documents we'll need from you</summary><div class="ans" style="padding:0 0 22px 0"><ul style="margin:0;padding-left:20px;font-size:15px;line-height:1.8;color:#4C4C4C"><li>Aadhaar card copy</li><li>PAN card</li><li>ICICI Bank passbook or cancelled cheque copy</li><li>Relieving letter from your previous employer</li><li>Proof of your resignation</li><li>Education certificates</li><li>Experience letters</li><li>Previous offer letters and increment letters</li><li>Payslips for the last 3 months</li><li>Passport-size photo</li></ul><p style="margin-top:12px;font-size:15px;line-height:1.6;color:#152D47;font-weight:700">It's easiest if you email them to us as PDFs.</p><p style="margin-top:12px;font-size:15px;line-height:1.6;color:#4C4C4C">Your salary account will be with ICICI Bank. If you already have one, just share the details with us. If not, we'll be happy to help you open one.</p></div></details>
+<details><summary>When to send them</summary><p class="ans" style="padding:0 0 22px 0;font-size:15px;line-height:1.6;color:#4C4C4C">Ideally 2 days before you join</p></details>
+</div>
+</div>
+</section>
+
+<section id="contact" style="padding:40px 24px;background:#F3ECDC">
+<div style="max-width:1120px;margin:0 auto">
+<h2 style="font-family:'Outfit',Arial,sans-serif;font-weight:300;font-size:44px;color:#152D47">Contact HR</h2>
+<p style="margin-top:10px;font-size:17px;color:#4C4C4C">Reach out any time — we're happy to help.</p>
+<div style="margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
+<div style="background:#FFFBF2;border:1px solid #0066FF;border-radius:20px;padding:32px">
+<h3 style="font-family:'Outfit',Arial,sans-serif;font-size:22px;font-weight:400;color:#152D47">Connect with your HRBP</h3>
+<p style="margin-top:16px;font-size:17px;line-height:1.7;color:#152D47">Himanshu Kothari<br><a href="mailto:himanshu.kothari@vslpowerhive.com" style="color:#0052CC">himanshu.kothari@vslpowerhive.com</a></p>
+</div>
+<div style="background:#FFFBF2;border:1px solid #0066FF;border-radius:20px;padding:32px">
+<h3 style="font-family:'Outfit',Arial,sans-serif;font-size:22px;font-weight:400;color:#152D47">Connect with Talent Acquisition</h3>
+<p style="margin-top:16px;font-size:17px;line-height:1.7;color:#152D47">Nagma Singh<br><a href="mailto:nagma.singh@vslpowerhive.com" style="color:#0052CC">nagma.singh@vslpowerhive.com</a></p>
+<p style="margin-top:14px;font-size:17px;line-height:1.7;color:#152D47">Sushim Ranjan Dutta<br><a href="mailto:sushim.dutta@vslpowerhive.com" style="color:#0052CC">sushim.dutta@vslpowerhive.com</a></p>
+</div>
+</div>
+<div style="margin-top:40px">
+<h3 style="font-family:'Outfit',Arial,sans-serif;font-size:28px;font-weight:300;color:#152D47">Our offices</h3>
+<div style="margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
+<div style="background:#FFFBF2;border:1px solid #E3D9C0;border-radius:20px;padding:28px">
+<h4 style="font-family:'Outfit',Arial,sans-serif;font-size:18px;font-weight:600;color:#0052CC">Corporate Office</h4>
+<p style="margin-top:10px;font-size:15px;line-height:1.7;color:#4C4C4C">VSL PowerHive Private Limited<br>BIOWONDER, Unit No. 1603, 16th Floor, 789, Anandapur Main Road, Eastern Metropolitan Bypass, E.K.T, Kolkata – 700107</p>
+</div>
+<div style="background:#FFFBF2;border:1px solid #E3D9C0;border-radius:20px;padding:28px">
+<h4 style="font-family:'Outfit',Arial,sans-serif;font-size:18px;font-weight:600;color:#0052CC">Oragadam Plant, Chennai</h4>
+<p style="margin-top:10px;font-size:15px;line-height:1.7;color:#4C4C4C">Oragadam Kanchipuram Road, Panaiyur Village, Panaiyur, Sriperumbudur Taluk, Kancheepuram District, Tamil Nadu – 603302</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="settling-in" style="padding:40px 24px">
+<div style="max-width:1120px;margin:0 auto">
+<h2 style="font-family:'Outfit',Arial,sans-serif;font-weight:300;font-size:44px;color:#152D47">Settling in</h2>
+<p style="margin-top:10px;font-size:17px;color:#4C4C4C">A few areas worth exploring if you're relocating.</p>
+<p style="margin-top:24px;font-size:17px;line-height:1.6;font-weight:600;color:#152D47">Relocating for this role? Your HR contact will share the support that applies to you.</p>
+<details class="pc" style="margin-top:14px"><summary>New Joiners' Relocation policy</summary><div class="ans" style="padding:0 28px 24px;font-size:15px;line-height:1.7;color:#4C4C4C"><ul style="margin:0;padding-left:20px"><li><b style="color:#152D47">Travel and Accommodation:</b> Covered for up to 10 days as per Domestic Travel Policy.</li><li style="margin-top:6px"><b style="color:#152D47">Household Goods Transportation:</b> Up to one month’s Gross Salary, capped at 3 Lacs</li><li style="margin-top:6px"><b style="color:#152D47">Relocation Claims:</b><ul style="margin:6px 0 0;padding-left:20px"><li>Submit within 3 months of transfer with supporting documents.</li><li style="margin-top:6px">Reimbursements recovered if leaving within 1 year.</li><li style="margin-top:6px">Management may approve advances, adjusted against claims or salary.</li></ul></li><li style="margin-top:6px"><b style="color:#152D47">Guest House Accommodation:</b><ul style="margin:6px 0 0;padding-left:20px"><li>Provided for the first 10 days; charges apply for extended stay.</li></ul></li></ul></div></details>
+<div style="margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px;align-items:start">
+<details class="pc"><summary>Oragadam (Plant)</summary><div class="ans" style="padding:0 28px 24px"><ul style="margin:0;padding-left:20px;font-size:15px;line-height:1.9;color:#152D47;font-weight:600"><li>Oragadam</li><li>Sriperumbudur</li><li>Irungattukottai</li><li>Walajabad Road / Thandalam</li><li>Mannur / Kunnam</li><li>Vallam</li><li>Padappai</li><li>Maraimalai Nagar</li><li>Singaperumal Koil</li><li>Guduvanchery</li></ul></div></details>
+<details class="pc"><summary>Kolkata (Corporate Office)</summary><div class="ans" style="padding:0 28px 24px"><ul style="margin:0;padding-left:20px;font-size:15px;line-height:1.9;color:#152D47;font-weight:600"><li>Anandapur</li><li>Kalikapur</li><li>Madurdaha</li><li>Rajdanga / Ruby</li><li>Mukundapur / Santoshpur</li><li>VIP Road / VIP Nagar</li><li>Kasba</li><li>Patuli</li><li>Haltu</li><li>Garia</li></ul></div></details>
+</div>
+</div>
+</section>
+
+<section id="help" style="padding:40px 24px">
+<div style="max-width:1120px;margin:0 auto">
+<h2 style="font-family:'Outfit',Arial,sans-serif;font-weight:300;font-size:44px;color:#152D47">Help and FAQs</h2>
+<div style="margin-top:28px">
+<div>
+<details style="border-bottom:1px solid #E3D9C0"><summary>Where will I find my joining details?</summary><p class="ans" style="padding:0 40px 22px 0;font-size:15px;line-height:1.6;color:#4C4C4C">They are in your offer letter, and we'll send you a friendly reminder 2 days before you join.</p></details>
+<details style="border-bottom:1px solid #E3D9C0"><summary>What should I bring on Day 1?</summary><p class="ans" style="padding:0 40px 22px 0;font-size:15px;line-height:1.6;color:#4C4C4C">Please bring the documents listed in your reminder. Digital copies are perfectly fine, so there's no need to print anything.</p></details>
+<details style="border-bottom:1px solid #E3D9C0"><summary>What happens on Day 1?</summary><p class="ans" style="padding:0 40px 22px 0;font-size:15px;line-height:1.6;color:#4C4C4C">HR welcomes you and gets you all set up — equipment, email, and your employee ID.</p></details>
+<details style="border-bottom:1px solid #E3D9C0"><summary>What equipment will I receive, and when?</summary><p class="ans" style="padding:0 40px 22px 0;font-size:15px;line-height:1.6;color:#4C4C4C">Everything will be ready and waiting for you on Day 1.</p></details>
+<details style="border-bottom:1px solid #E3D9C0"><summary>Can I change my joining date?</summary><p class="ans" style="padding:0 40px 22px 0;font-size:15px;line-height:1.6;color:#4C4C4C">Of course. Just let HR know as early as you can.</p></details>
+<details style="border-bottom:1px solid #E3D9C0"><summary>What if my current employer releases me earlier or later than planned?</summary><p class="ans" style="padding:0 40px 22px 0;font-size:15px;line-height:1.6;color:#4C4C4C">Share your new relieving date with HR. We will check what is possible and let you know.</p></details>
+<details style="border-bottom:1px solid #E3D9C0"><summary>What if I am missing a document, such as my relieving letter?</summary><p class="ans" style="padding:0 40px 22px 0;font-size:15px;line-height:1.6;color:#4C4C4C">Just let HR know, and we'll work out the best way forward together.</p></details>
+<details style="border-bottom:1px solid #E3D9C0"><summary>Is there a background verification or medical check?</summary><p class="ans" style="padding:0 40px 22px 0;font-size:15px;line-height:1.6;color:#4C4C4C">Yes. HR will gently walk you through exactly what's needed.</p></details>
+<details style="border-bottom:1px solid #E3D9C0"><summary>What do I need to share about my resignation?</summary><p class="ans" style="padding:0 40px 22px 0;font-size:15px;line-height:1.6;color:#4C4C4C">Share proof of your resignation and your separation from your previous company or companies.</p></details>
+<details style="border-bottom:1px solid #E3D9C0"><summary>When will I speak to my hiring manager and team?</summary><p class="ans" style="padding:0 40px 22px 0;font-size:15px;line-height:1.6;color:#4C4C4C">We'll set this up for you, timed around when you're free to connect.</p></details>
+<details style="border-bottom:1px solid #E3D9C0"><summary>Will someone show me around?</summary><p class="ans" style="padding:0 40px 22px 0;font-size:15px;line-height:1.6;color:#4C4C4C">Yes. Right after you join, we'll walk you through everything together.</p></details>
+<details style="border-bottom:1px solid #E3D9C0"><summary>Where can I learn about the company before joining?</summary><p class="ans" style="padding:0 40px 22px 0;font-size:15px;line-height:1.6;color:#4C4C4C">Watch the videos on this page.</p></details>
+<details style="border-bottom:1px solid #E3D9C0"><summary>Who can I ask if I have questions?</summary><p class="ans" style="padding:0 40px 22px 0;font-size:15px;line-height:1.6;color:#4C4C4C">Reach out to the same HR person you've been talking to. They'll be glad to help.</p></details>
+
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding:40px 24px 56px">
+<div style="max-width:1120px;margin:0 auto;background:#FFFBF2;border:1px solid #E3D9C0;border-radius:28px;padding:64px 32px;text-align:center">
+<h2 class="fu" style="font-family:'Outfit',Arial,sans-serif;font-weight:300;font-size:44px;color:#152D47">The countdown is on. We’re excited to have you on board!</h2>
+<div class="uline" aria-hidden="true" style="width:120px;height:4px;border-radius:4px;background:#0066FF;margin:24px auto 0"></div>
+</div>
+</section>
+
+<section style="background:#152D47;padding:64px 24px;text-align:center"><p style="font-weight:800;text-transform:uppercase;letter-spacing:.03em;line-height:1.15;font-size:clamp(26px,5vw,44px);color:#fff">Empowering Potential.<br>Powering Possibilities.</p><div style="width:64px;height:4px;border-radius:4px;background:#0066FF;margin:26px auto 0"></div><div style="width:min(520px,80%);height:1px;background:rgba(255,255,255,.22);margin:36px auto 0"></div><img src="assets/vikramsolar-logo.png" alt="A Vikram Solar Enterprise" width="720" height="89" style="display:block;width:300px;max-width:70%;height:auto;margin:32px auto 0"></section>
+
+<footer style="padding:28px 24px;border-top:1px solid #E3D9C0;text-align:center;font-size:14px;color:#4C4C4C"><span style="font-weight:600;font-size:16px;letter-spacing:0.06em;color:#152D47">POWERHIVE <span style="color:#0052CC">PREPARE</span></span> | Prepared, Connected and Confident before Day One</footer>
+
+</div>
+
+</body>
+</html>
